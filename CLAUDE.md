@@ -1,8 +1,9 @@
 # CLAUDE.md: Aether Nova company website
 
 Static marketing site for **Aether Nova** (formerly Aether Link), an AI / software startup from Pakistan.
-Live: https://aether-link-tech.github.io/Aether-Link/  ·  Repo: https://github.com/Aether-Link-Tech/Aether-Link
-(The repo, GitHub org, Pages URL and email still carry the old "Aether Link" name until the owner renames them. Visible site text says "Aether Nova".)
+Live: https://aether-nova-dev.github.io/Aether-Link/ (moving to the custom domain **aethernova.dev**, bought on Namecheap)  ·  Repo: https://github.com/aether-nova-dev/Aether-Link
+(The GitHub account was renamed from `Aether-Link-Tech` to `aether-nova-dev` in Dec 2026. The old Pages URL `aether-link-tech.github.io/Aether-Link/` now returns 404. `og:image`, `robots.txt`, `sitemap.xml` and the README's live-site line still use it on purpose; they switch to `https://aethernova.dev/` once the domain is connected. The repo name `Aether-Link` and the email still carry the old name. Visible site text says "Aether Nova".)
+Team: Muhammad Ayyan is Co-Founder & CEO; Muhammad Asim Qureshi is Co-Founder & CTO (shown on about.html).
 
 ## Stack and architecture
 - Plain HTML pages + Tailwind CSS + vanilla JS. **No framework, no bundler, no npm.**
