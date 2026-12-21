@@ -27,7 +27,7 @@ window.AETHER_CONFIG = {
   // Add or remove social links freely. Supported icons: linkedin, github, x, facebook, instagram
   social: {
     linkedin: "https://www.linkedin.com/company/135697817/",
-    github: "https://github.com/Aether-Link-Tech",
+    github: "https://github.com/aether-nova-dev",
     instagram: "https://www.instagram.com/aether_nova_official/"
   }
 };
