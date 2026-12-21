@@ -34,6 +34,6 @@ Every push to `main` goes live in about a minute. There is no build step.
 
 ### When you buy a domain
 1. Repo **Settings -> Pages -> Custom domain**: enter it (e.g. `aetherlink.pk`) and tick *Enforce HTTPS*.
-2. At your domain registrar, add the DNS records GitHub shows (4 `A` records for the root domain, or a `CNAME` for `www` pointing to `aether-link-tech.github.io`).
+2. At your domain registrar, add the DNS records GitHub shows (4 `A` records for the root domain, or a `CNAME` for `www` pointing to `aether-nova-dev.github.io`).
 3. Replace `https://aether-link-tech.github.io/Aether-Link/` in `robots.txt` and `sitemap.xml` with your domain.
 4. Change `email` in `js/config.js` to your company-domain address.
