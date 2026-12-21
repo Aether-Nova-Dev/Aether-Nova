@@ -27,8 +27,8 @@
           navy2:    'rgb(var(--navy2) / <alpha-value>)'
         },
         boxShadow: {
-          soft: '0 10px 30px rgba(29,78,216,.08)',
-          lift: '0 18px 44px rgba(29,78,216,.18)'
+          soft: '0 10px 30px rgba(107,58,44,.07)',
+          lift: '0 18px 44px rgba(107,58,44,.16)'
         }
       }
     }
