@@ -145,7 +145,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 .page-hero{position:relative;overflow:hidden;background:rgb(var(--page))}
 .page-hero::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(600px 300px at 90% 0%,rgb(124 58 237 / .14),transparent 70%),radial-gradient(700px 320px at 10% 100%,rgb(37 99 235 / .12),transparent 70%)}
 .page-hero::after{content:"";position:absolute;right:-40px;top:50%;width:380px;height:260px;transform:translateY(-50%);pointer-events:none;background:url("../assets/logo.svg") center/contain no-repeat;opacity:.08}
-.thumb{height:150px;border-radius:.75rem;margin-bottom:1rem;position:relative;overflow:hidden;background:linear-gradient(135deg,var(--c1),var(--c2));transition:transform .4s}
+.thumb{height:170px;border-radius:.75rem;margin-bottom:1rem;position:relative;overflow:hidden;background:linear-gradient(135deg,var(--c1),var(--c2));transition:transform .4s}
+.thumb img{position:relative;z-index:1}
+.thumb-logo{background:#fff;border:1px solid rgb(var(--line))}
+.thumb-logo::after{display:none}
 .thumb::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 20%,rgb(255 255 255 / .35),transparent 55%)}
 .lift:hover .thumb{transform:scale(1.03)}
 .target-pulse:target{border-color:rgb(var(--brand));box-shadow:0 0 0 4px rgb(var(--brand) / .18)}
