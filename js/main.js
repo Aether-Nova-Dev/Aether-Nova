@@ -73,6 +73,7 @@
       b.classList.add('on'); b.setAttribute('aria-pressed', 'true');
       var f = b.dataset.f;
       $$('[data-cat]').forEach(function (card) { card.classList.toggle('hidden', f !== 'all' && card.dataset.cat !== f); });
+      $$('[data-group]').forEach(function (g) { g.classList.toggle('hidden', !g.querySelector('[data-cat]:not(.hidden)')); });
     });
   });
 
