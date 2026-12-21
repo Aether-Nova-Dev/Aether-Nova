@@ -1,36 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="255 245 1030 610" width="1030" height="610" role="img" aria-label="Aether Nova logo">
   <defs>
-    <!-- A: deep navy (top-left) to electric blue to violet (bottom-right) -->
+    <!-- A: espresso (top-left) to chocolate to ochre to burnt amber (bottom-right) -->
     <linearGradient id="an-a" x1="480" y1="300" x2="1150" y2="800" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#06123f"/>
-      <stop offset=".42" stop-color="#0a3db8"/>
-      <stop offset=".75" stop-color="#0a8cff"/>
-      <stop offset="1" stop-color="#9a1bff"/>
+      <stop offset="0" stop-color="#2a160e"/>
+      <stop offset=".42" stop-color="#6b3a2c"/>
+      <stop offset=".75" stop-color="#c08a2e"/>
+      <stop offset="1" stop-color="#8a4a22"/>
     </linearGradient>
     <!-- inner fold of the left leg -->
     <linearGradient id="an-fold" x1="700" y1="440" x2="560" y2="630" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#020a2e"/>
-      <stop offset="1" stop-color="#0a2a8a"/>
+      <stop offset="0" stop-color="#1a0d08"/>
+      <stop offset="1" stop-color="#4a2618"/>
     </linearGradient>
     <!-- crescent under the orbit -->
     <linearGradient id="an-blade" x1="450" y1="700" x2="880" y2="750" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#0a2a8a"/>
-      <stop offset=".6" stop-color="#0b5be6"/>
-      <stop offset="1" stop-color="#17a8ff"/>
+      <stop offset="0" stop-color="#4a2618"/>
+      <stop offset=".6" stop-color="#8f5a2a"/>
+      <stop offset="1" stop-color="#d9a548"/>
     </linearGradient>
-    <!-- orbit: navy tail, bright cyan core, blue, violet rim -->
+    <!-- orbit: dark brown tail, bright gold core, ochre, chocolate rim -->
     <linearGradient id="an-orbit" x1="270" y1="800" x2="1270" y2="300" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#0a1a7a"/>
-      <stop offset=".22" stop-color="#1238d8"/>
-      <stop offset=".42" stop-color="#16d2ff"/>
-      <stop offset=".6" stop-color="#1e8bff"/>
-      <stop offset=".82" stop-color="#2a3cff"/>
-      <stop offset="1" stop-color="#a21cff"/>
+      <stop offset="0" stop-color="#3a1e12"/>
+      <stop offset=".22" stop-color="#7a4030"/>
+      <stop offset=".42" stop-color="#f0cf86"/>
+      <stop offset=".6" stop-color="#c08a2e"/>
+      <stop offset=".82" stop-color="#8a4a2a"/>
+      <stop offset="1" stop-color="#6b3a2c"/>
     </linearGradient>
     <radialGradient id="an-glow" cx="900" cy="540" r="140" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#ffffff" stop-opacity=".9"/>
-      <stop offset=".35" stop-color="#bff4ff" stop-opacity=".5"/>
-      <stop offset="1" stop-color="#bff4ff" stop-opacity="0"/>
+      <stop offset=".35" stop-color="#fff0cc" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#fff0cc" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
@@ -56,7 +56,7 @@
     C350 688 296 735 304 772
     C314 812 420 812 525 803 Z"/>
   <!-- glowing inner edge of the right loop -->
-  <path d="M880 345 C960 314 1068 294 1122 306 C1166 318 1160 362 1116 412 C1066 466 1008 505 952 527" fill="none" stroke="#7ff3ff" stroke-width="7" stroke-linecap="round" opacity=".75"/>
+  <path d="M880 345 C960 314 1068 294 1122 306 C1166 318 1160 362 1116 412 C1066 466 1008 505 952 527" fill="none" stroke="#ffe2a0" stroke-width="7" stroke-linecap="round" opacity=".75"/>
   <!-- highlight where the orbit crosses the A -->
   <ellipse cx="900" cy="540" rx="140" ry="22" transform="rotate(-18 900 540)" fill="url(#an-glow)"/>
 </svg>
