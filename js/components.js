@@ -71,7 +71,7 @@
   }).join('');
 
   var footer =
-    '<footer class="site-footer bg-navy text-[#d8ccb8] pt-16 pb-6">' +
+    '<footer class="site-footer bg-navy text-[#c3cde4] pt-16 pb-6">' +
       '<span class="watermark" style="right:-80px;bottom:-60px;width:520px;height:320px" aria-hidden="true"></span>' +
       '<div class="relative mx-auto max-w-6xl px-4">' +
         '<div class="grid gap-9 sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1.3fr]">' +
@@ -90,7 +90,7 @@
             (C.address ? '<a class="foot-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(C.address) + '">' + C.address + '</a>' : '') +
             '<a data-nav href="contact.html" class="btn btn-primary mt-4 !py-2.5 !text-sm">Start a Project <span data-icon="arrow" class="block w-4 h-4"></span></a></div>' +
         '</div>' +
-        '<div class="border-t border-white/10 mt-12 pt-5 flex flex-col sm:flex-row gap-2 justify-between text-xs text-[#a89a87]">' +
+        '<div class="border-t border-white/10 mt-12 pt-5 flex flex-col sm:flex-row gap-2 justify-between text-xs text-[#8a96b3]">' +
           '<span>&copy; ' + new Date().getFullYear() + ' Aether Nova. All rights reserved.</span><span>Designed &amp; built by the Aether Nova team.</span></div>' +
       '</div>' +
     '</footer>' +
